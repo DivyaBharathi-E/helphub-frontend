@@ -11,7 +11,7 @@ const NavBar = () => {
         <Link to="/" className="hover:underline">Home</Link>
         <Link to="/register" className="hover:underline">Register</Link>
         <Link to="/login" className="hover:underline">Login</Link>
-        <Link to="/request-help" className="hover:underline">Request Help</Link>
+        <Link to="/request-help" className="hover:underline">Submit Help</Link>
         <Link to="/view-requests" className="hover:underline">View Requests</Link>
       </div>
     </nav>
